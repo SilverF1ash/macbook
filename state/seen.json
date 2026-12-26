@@ -43,25 +43,25 @@
       "store": "Cambridge",
       "ok": false,
       "error": "HTTP 403",
-      "checked_at": "2026-12-26T07:46:19.956023+00:00"
+      "checked_at": "2026-12-26T14:50:00.571469+00:00"
     },
     "075": {
       "store": "North Jersey",
       "ok": false,
       "error": "HTTP 403",
-      "checked_at": "2026-12-26T07:46:19.956023+00:00"
+      "checked_at": "2026-12-26T14:50:00.571469+00:00"
     },
     "191": {
       "store": "Overland Park",
       "ok": false,
       "error": "HTTP 403",
-      "checked_at": "2026-12-26T07:46:19.956023+00:00"
+      "checked_at": "2026-12-26T14:50:00.571469+00:00"
     },
     "055": {
       "store": "Madison Heights",
       "ok": false,
       "error": "HTTP 403",
-      "checked_at": "2026-12-26T07:46:19.956023+00:00"
+      "checked_at": "2026-12-26T14:50:00.571469+00:00"
     }
   }
 }
